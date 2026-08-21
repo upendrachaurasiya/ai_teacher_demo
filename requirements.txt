@@ -1,0 +1,7 @@
+langchain
+langchain_huggingface
+dotenv
+langchain-text-splitters
+langgraph
+pypdf
+jupyterlab
